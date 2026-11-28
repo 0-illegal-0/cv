@@ -89,6 +89,7 @@ CSS TABLE OF CONTENTS
 }
 
 
+
 .about-content h1 {
   /* font-family: "Radio_Canada";*/
   color: var(--primary);
@@ -116,10 +117,11 @@ p{
   line-height: inherit;
   box-sizing: border-box;
   list-style: none;
-  scrollbar-color: rebeccapurple transparent;
-  /*   scrollbar-color: #c3bbfe #edebf9; */
-  scrollbar-width: thin
+ /* scrollbar-color: rebeccapurple transparent;
+  scrollbar-width: thin*/
 }
+
+
 
 body {
   margin: 0;
@@ -259,9 +261,10 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
   height: 320px;
   display: flex;
   justify-content: center;
-  background-color: #e4e1dc;
    border-top-right-radius: 10px;
   border-top-left-radius: 10px;
+  padding: 15px;
+  padding-bottom: 0;
 
 }
 
@@ -269,8 +272,7 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-top-right-radius: 10px;
-  border-top-left-radius: 10px;
+  border-radius: 10px;
 }
 
 .avatar-personal-info {
@@ -641,9 +643,6 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
   z-index: 5;
 }
 
-.about-content {
-  /* overflow-y: hidden;*/
-}
 
 /* all sections */
 
@@ -651,8 +650,8 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
   font-size: var(--fs-3xl);
   font-weight: bolder;
   line-height: 0;
-  margin-top: 15px;
-  margin-left: 5px;
+  margin-top: 14px;
+  margin-left: 14px;
 }
 
 /* resume */
@@ -1308,7 +1307,7 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
 .education-head {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   margin-bottom: 8px;
   margin-top: 32px;
 }
@@ -1365,7 +1364,7 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
 
 .education-section .line {
   margin: auto 7px;
-  width: 20px;
+  width: 12px;
   height: 2px;
   background-color: #616060;
   /* background-color: #c13aa9;*/
@@ -1374,7 +1373,7 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
 .education-section-paragraph {
   font-size: var(--fs-base);
   margin-top: 12px;
-  text-align: center;
+  text-align: left;
   line-height: 1.7;
 }
 
@@ -2617,36 +2616,32 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
   }
 }
 
-/* width *//*
-::-webkit-scrollbar {
-  width: 10px;
-  padding: 5px;
-}*/
+/* width */
+
 
 /* Track */
-/*
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
 ::-webkit-scrollbar-track {
   background: #f0e8fcb0;
-    border-radius: 5px;
-
-  border-top: none;
-  border-bottom: none;
-  background-image: linear-gradient(to top, #ffffff, #f0e8fcb0, #fff);
-
+  border-radius: 5px;
 }
 
-::-webkit-scrollbar-button:vertical:decrement {
-  background-image: url("./assets/images/icons/cross.png");
-  background-repeat: no-repeat;
-  background-position: center;
-}
-
-/* Handle *//*
+/* Handle */
 ::-webkit-scrollbar-thumb {
-  background: #dbbce9e0; /*5a88b3*/
- /* border-radius: 5px;
+  background: rebeccapurple; /*5a88b3*/
+  border-radius: 5px;
 
-}*/
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+
+}
+
 
 /* Handle on hover *//*
 ::-webkit-scrollbar-thumb:hover {
@@ -3008,4 +3003,6 @@ box-shadow: 0 0 20px rgba(130, 100, 240, 0.22);
   background-color: #c8e1f7;
 ;
 }
+
+
     /*  background-image: linear-gradient(to left, #6489f7, #d53a9d, #6489f7); */
