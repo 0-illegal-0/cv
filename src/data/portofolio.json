@@ -4,7 +4,7 @@
     {
       "id": 0,
       "project-name": "karma",
-      "project-image": "/images/portofolio/karma/project-10.jpg",
+      "project-image": "/images/portofolio/karma/faiz-rhm-OHChwsgiepI-unsplash.jpg",
       "type": "image",
       "prototype-review": {
         "prototype-review-details": [
@@ -19,19 +19,15 @@
         "prototype-images": [
           {
             "id": 0,
-            "image": "/images/portofolio/karma/other_imges/project-10.jpg"
+            "image": "/images/portofolio/karma/other_imges/shahrouz-nikpoush-maWgQvU-2RQ-unsplash.jpg"
           },
           {
             "id": 1,
-            "image": "/images/portofolio/karma/other_imges/project-6.jpg "
+            "image": "/images/portofolio/karma/other_imges/pexels-amina-filkins-5424635.jpg"
           },
           {
             "id": 2,
-            "image": "/images/portofolio/karma/other_imges/project-10.jpg "
-          },
-          {
-            "id": 2,
-            "image": "/images/portofolio/karma/other_imges/project-10.jpg "
+            "image": "/images/portofolio/karma/other_imges/pexels-mart-production-7667442.jpg"
           }
         ]
       }
@@ -134,6 +130,38 @@
     },
     {
       "id": 4,
+      "project-name": "Green Earth",
+      "project-image": "/images/portofolio/green-earth/project-2.jpg",
+      "type": "sound",
+      "prototype-review": {
+        "prototype-review-details": [
+          { "value": "Johnson Tomas", "title": "Client" },
+          { "value": "UI/UX Design", "title": "Category" },
+          { "value": "40 days", "title": "Duration" },
+          { "value": "40 days", "title": "Web Site" }
+        ],
+        "description": "Duis at viverra lacus. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Curabitur mi est, fringilla non magna et, sollicitudin elementum ex. Suspendisse molestie urna molestie risus laoreet semper. Suspendisse placerat metus consequat tellus dapibus aliquam. Quisque semper ullamcorper mauris, quis volutpat sem sodales quis. Aenean ut cursus nisl. Mauris posuere sapien a mi eleifend ornare. Phasellus suscipit ex a tortor tincidunt, eget lacinia lacus pulvinar. Phasellus posuere diam tortor, sed pretium quam tristique non. Sed metus felis, volutpat in viverra ac, egestas vel urna.",
+
+        "technologies": ["HTML", "CSS", "JAVASCRIPT", "BOOTSTRAP", "FIGMA"],
+
+        "prototype-images": [
+          {
+            "id": 0,
+            "image": "/images/portofolio/green-earth/other_imges/project-3.jpg"
+          },
+          {
+            "id": 1,
+            "image": "/images/portofolio/green-earth/other_imges/project-3.jpg"
+          },
+          {
+            "id": 2,
+            "image": "/images/portofolio/green-earth/other_imges/project-10.jpg"
+          }
+        ]
+      }
+    },
+        {
+      "id": 5,
       "project-name": "Green Earth",
       "project-image": "/images/portofolio/green-earth/project-2.jpg",
       "type": "sound",

@@ -91,7 +91,7 @@ function projectFilter(type) {
 function Portofolio() {
   return (
     <div className="section portofolio" id="portofolio">
-      <h2>Portofolio</h2>
+      <span className="section-name">Portofolio</span>
       <div className="project-types">
         {portofolioData["projects-types"].map((value) => {
           return (

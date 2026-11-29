@@ -55,7 +55,7 @@ function JobNameAnimation() {
 
   return (
     <div className="job-description-text">
-      <span>I am a </span>
+      <span>a </span>
       <h1 ref={jobNameRef}>{jobName}|</h1>
     </div>
   );
@@ -80,7 +80,7 @@ function About({ contentBody }) {
     <div id="about-content" className="about-content section" ref={contentBody}>
       <span className="section-name">About</span>
       <div className="personal-informations">
-        <span className="owner-name">I'm {aboutData["name"]}</span>
+        <span className="owner-name">I Am {aboutData["name"]}</span>
         <JobNameAnimation />
         <p>
           A skilled <strong>{aboutData["job-title"]}</strong>{" "}
@@ -137,7 +137,7 @@ function Carousel() {
         onFocus={() => setPaused(true)}
         onBlur={() => setPaused(false)}
       >
-        <h2>What our clients say about us</h2>
+        <h2>Customer Reviews </h2>
 
         <div className="viewport">
           <div

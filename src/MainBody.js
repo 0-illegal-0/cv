@@ -127,6 +127,7 @@ function Icons({ contentBodyWidth }) {
   });
   return (
     <div className="bottom-section" ref={bottomSection}>
+      <div className="fade"></div>
       <div
         className="right-section-in-bottom"
         style={{

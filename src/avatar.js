@@ -1,8 +1,9 @@
 /*import AvatarImage from "./assets/images/avatar/44508.jpg";15591 20011 // 44508*/
 import AvatarImage from "./assets/images/avatar/avatar.jpg";
-import twitter from "./assets/images/icons/contact/twitter.png";
-import facebook from "./assets/images/icons/contact/facebook.png";
-import github from "./assets/images/icons/contact/github.png";
+import linkedin from "./assets/images/icons/contact/linkedin.png";
+import facebook from "./assets/images/icons/contact/facebook-2.png";
+import github from "./assets/images/icons/contact/github-3.png";
+import instagram from "./assets/images/icons/contact/instgram-2.png";
 
 function Avatar() {
   return (
@@ -18,10 +19,10 @@ function Avatar() {
           </div>
 
           <div className="social-media-icons">
-            <img src={twitter} alt="" />
+            <img src={linkedin} alt="" />
             <img src={facebook} alt="" />
-
             <img src={github} alt="" />
+            <img src={instagram} alt="" />
           </div>
 
           <div className="personal-data">
