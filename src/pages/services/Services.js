@@ -65,7 +65,7 @@ function Services() {
 
   return (
     <div className="section" id="services">
-      <h2>Services</h2>
+      <span className="section-name">Services</span>
       <div className="services-body">
         <div className="available-services">
           {servicesData["available-services"].map((value, index) => {
@@ -78,7 +78,7 @@ function Services() {
               >
                 <div>
                   <img alt="" src={serviceseImage[index]} />
-                  <h2> {value["title"]}</h2>
+                  <h3> {value["title"]}</h3>
                   <p>{value["description"]}</p>
                 </div>
               </div>
@@ -90,7 +90,7 @@ function Services() {
           {servicesData["rules-of-work"].map((value, index) => {
             return (
               <div>
-                <h3>{value["title"]}</h3>
+                <h4>{value["title"]}</h4>
                 <p>{value["text"]}</p>
               </div>
             );
